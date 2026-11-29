@@ -22,59 +22,60 @@
 
 **🐱 My GitHub Data** 
 
-> 📦 8.7 GB Used in GitHub's Storage 
+> 📦 8.9 GB Used in GitHub's Storage 
  > 
-> 🏆 4,043 Contributions in the Year 2026
+> 🏆 4,111 Contributions in the Year 2026
  > 
 > 📜 120 Public Repositories 
  > 
-> 🔑 47 Private Repositories 
+> 🔑 48 Private Repositories 
  > 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                1351 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.83 % 
-🌆 Daytime                4322 commits        ████████████░░░░░░░░░░░░░   47.46 % 
-🌃 Evening                2218 commits        ██████░░░░░░░░░░░░░░░░░░░   24.35 % 
-🌙 Night                  1216 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.35 % 
+🌞 Morning                1351 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.75 % 
+🌆 Daytime                4341 commits        ████████████░░░░░░░░░░░░░   47.41 % 
+🌃 Evening                2240 commits        ██████░░░░░░░░░░░░░░░░░░░   24.46 % 
+🌙 Night                  1225 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.38 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   1523 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.72 % 
-Tuesday                  1722 commits        █████░░░░░░░░░░░░░░░░░░░░   18.91 % 
-Wednesday                1610 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.68 % 
-Thursday                 1668 commits        █████░░░░░░░░░░░░░░░░░░░░   18.32 % 
-Friday                   1193 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.10 % 
-Saturday                 829 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.10 % 
-Sunday                   562 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.17 % 
+Monday                   1523 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.63 % 
+Tuesday                  1722 commits        █████░░░░░░░░░░░░░░░░░░░░   18.81 % 
+Wednesday                1610 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.58 % 
+Thursday                 1668 commits        █████░░░░░░░░░░░░░░░░░░░░   18.22 % 
+Friday                   1193 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.03 % 
+Saturday                 870 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.50 % 
+Sunday                   571 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.24 % 
 ```
 
 
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               47 repos            ██████████░░░░░░░░░░░░░░░   39.83 % 
-JavaScript               25 repos            █████░░░░░░░░░░░░░░░░░░░░   21.19 % 
-Shell                    11 repos            ██░░░░░░░░░░░░░░░░░░░░░░░   09.32 % 
-Astro                    9 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.63 % 
-Python                   5 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.24 % 
-C#                       4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.39 % 
-HTML                     4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.39 % 
-Java                     4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.39 % 
-Go                       3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.54 % 
+TypeScript               47 repos            ██████████░░░░░░░░░░░░░░░   40.17 % 
+JavaScript               25 repos            █████░░░░░░░░░░░░░░░░░░░░   21.37 % 
+Shell                    11 repos            ██░░░░░░░░░░░░░░░░░░░░░░░   09.40 % 
+Astro                    8 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.84 % 
+Python                   5 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.27 % 
+C#                       4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.42 % 
+Java                     4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.42 % 
+Go                       3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.56 % 
+HTML                     3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.56 % 
 Blade                    1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.85 % 
 C                        1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.85 % 
 C++                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.85 % 
 Jinja                    1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.85 % 
 Kotlin                   1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.85 % 
+MDX                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.85 % 
 PHP                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.85 % 
 ```
 
 
 
 
- Last Updated on 28/11/2026 11:00:46 UTC
+ Last Updated on 29/11/2026 11:00:47 UTC
 <!--END_SECTION:waka-->
 
 ![](./profile-3d-contrib/profile-night-rainbow.svg)
